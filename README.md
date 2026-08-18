@@ -1,7 +1,7 @@
 ## Hi there 👋
 
 <!--
-**Bkfactor/Bkfactor** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Bkfactor/Bkfactor** is a Data_Scientist_special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
 Here are some ideas to get you started:
 
